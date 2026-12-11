@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Data and Artifacts (except sample templates if needed)
+data/raw/*.csv
+data/processed/*.csv
+ml/artifacts/*.joblib
+!ml/artifacts/model_metadata.json
+
+# Node & Frontend (for later phases)
+node_modules/
+dist/
+.DS_Store
+
+# IDE & OS
+.vscode/
+.idea/
+.sf/
+Thumbs.db
+
+# Databases & SQLite
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/data/*.db
+
+.venv.backup_teammate/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Additional Python caches
+.mypy_cache/
+.ruff_cache/
+# Teammate-generated local setup and troubleshooting files
+reports/teammate_setup_errors.txt
+reports/teammate_setup_report.md
+reports/teammate_startup_commands.txt
+
+# Exclude historical reports
+reports/
+
+# Exclude historical results containing previous repository details
+experiments/results/phase7b_2_provenance_results.json
+experiments/results/phase7b_multiclass_results.json
